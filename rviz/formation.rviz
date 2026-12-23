@@ -1,0 +1,73 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid
+      Cell Size: 1
+      Plane Cell Count: 30
+    - Class: rviz_default_plugins/Map
+      Enabled: true
+      Name: Shared map
+      Topic:
+        Value: /map
+        Durability Policy: Transient Local
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: Leader history
+      Color: 40; 210; 255
+      Line Style: Billboards
+      Line Width: 0.025
+      Topic:
+        Value: /formation/leader_path
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: Robot 1 executed path
+      Color: 120; 190; 255
+      Topic:
+        Value: /robot1/formation/trajectory
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: Robot 2 executed path
+      Color: 255; 163; 70
+      Topic:
+        Value: /robot2/formation/trajectory
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: Robot 3 executed path
+      Color: 232; 104; 235
+      Topic:
+        Value: /robot3/formation/trajectory
+    - Class: rviz_default_plugins/PoseArray
+      Enabled: true
+      Name: Robot headings
+      Color: 50; 255; 100
+      Arrow Length: 0.3
+      Topic:
+        Value: /formation/poses
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Formation status
+      Topic:
+        Value: /formation/markers
+  Enabled: true
+  Global Options:
+    Background Color: 34; 40; 48
+    Fixed Frame: map
+    Frame Rate: 30
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Current View
+      Scale: 65
+Window Geometry:
+  Width: 1200
+  Height: 800

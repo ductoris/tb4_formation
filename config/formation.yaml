@@ -1,0 +1,22 @@
+coordinator:
+  ros__parameters:
+    map_frame: map
+    base_frame: base_link
+    frequency: 20.0
+    status_frequency: 5.0
+    input_timeout: 0.45
+    intent_timeout: 0.35
+    pose_skew_limit: 0.18
+    amcl_timeout: 2.4
+    amcl_update_period: 0.9
+    amcl_max_xy_variance: 0.06
+    amcl_max_yaw_variance: 0.16
+    arm_max_measured_speed: 0.035
+    control:
+      desired_gap: 0.80
+      minimum_clearance: 0.49
+      slow_clearance: 0.68
+      lookahead: 0.22
+      leader_max_speed: 0.22
+      follower_max_speed: 0.28
+      max_angular_speed: 1.20
